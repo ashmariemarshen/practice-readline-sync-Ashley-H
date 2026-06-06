@@ -1,0 +1,13 @@
+const readline = require('readline-sync');
+let name = readline.question("What is your name? ");
+let ans1 = readline.question("What is the output of: console.log(7 + 2) ");
+let ans2 = readline.question("What is the output of: console.log(\"7\" + \"2\") ");
+let ans3 = readline.question("What data type does question 2 yield? ");
+let ans4 = readline.question("What is one way to convert a string to a number in JavaScript? ");
+let ans5 = readline.question("What is another way to convert a string to a number in JavaScript? ");
+console.log("Hello, " + name + "! Here are your answers:");
+console.log("For question 1, you entered: " + ans1);
+console.log("For question 2, you entered: " + ans2);
+console.log("For question 3, you entered: " + ans3);
+console.log("For question 4, you entered: " + ans4);
+console.log("For question 5, you entered: " + ans5);
